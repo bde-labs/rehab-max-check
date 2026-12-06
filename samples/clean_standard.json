@@ -1,0 +1,82 @@
+{
+ "program": "standard",
+ "purpose": "purchase",
+ "property": {
+  "units": 1,
+  "condo": false,
+  "actual_age_years": 40,
+  "termite_damage": false,
+  "utilities_operable": false
+ },
+ "values": {
+  "purchase_price": "210000",
+  "inducements": "0",
+  "as_is_appraisal": "205000",
+  "after_improved_value": "285000"
+ },
+ "borrower": {
+  "min_decision_credit_score": 700,
+  "occupancy": "primary"
+ },
+ "costs": [
+  {
+   "label": "Repairs",
+   "amount": "80000",
+   "kind": "repair"
+  },
+  {
+   "label": "Work write-up",
+   "amount": "1200",
+   "kind": "consultant_writeup"
+  },
+  {
+   "label": "Draw inspection 1",
+   "amount": "375",
+   "kind": "draw_inspection"
+  },
+  {
+   "label": "Draw inspection 2",
+   "amount": "375",
+   "kind": "draw_inspection"
+  },
+  {
+   "label": "Draw inspection 3",
+   "amount": "375",
+   "kind": "draw_inspection"
+  },
+  {
+   "label": "Draw inspection 4",
+   "amount": "375",
+   "kind": "draw_inspection"
+  },
+  {
+   "label": "Title update",
+   "amount": "400",
+   "kind": "title_update"
+  },
+  {
+   "label": "Permits",
+   "amount": "1000",
+   "kind": "permit"
+  }
+ ],
+ "contingency": {
+  "amount": "12615.00",
+  "base_mode": "costs_and_fees"
+ },
+ "payment_reserve": {
+  "monthly_payment": "1950",
+  "months": 3,
+  "units_unoccupied": 1,
+  "rehab_period_months": 6
+ },
+ "fees": {
+  "origination_financed": "1538.48"
+ },
+ "nationwide_limit": "600000",
+ "stated": {
+  "adjusted_as_is": "205000",
+  "max_mortgage": "298284",
+  "verdict": true
+ }
+}
